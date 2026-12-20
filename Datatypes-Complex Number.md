@@ -13,6 +13,19 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 
+```python
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
+x = complex(a, b)
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+```
+
 ## Output
 
+![Output for Question-4.py](screenshots/Question-4.png)
+
 ## Result
+
+Thus, the program was executed successfully and the output was verified.

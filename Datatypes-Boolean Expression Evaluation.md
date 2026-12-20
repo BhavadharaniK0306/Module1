@@ -16,7 +16,21 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## 💻 Program
 
+```python
+a = 0 == True
+b = False == False
+c = True + True
+d = False + 9
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+```
 
 ## Output
 
+![Output for Question-2.py](screenshots/Question-2.png)
+
 ## Result
+
+Thus, the program was executed successfully and the output was verified.
